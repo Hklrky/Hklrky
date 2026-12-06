@@ -43,10 +43,6 @@ I've been learning programming for about 3 years since junior high school.
   </a>
 </p>
 
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=hklrky&show_icons=true&locale=en&layout=compact" alt="Most Used Languages" />
-</p>
-
 ---
 
 ### Socials
